@@ -1,18 +1,25 @@
-![](https://github.com/Frankmoises7/FrankMoises/blob/master/banner%20copia.png?raw=true)
+# Frank Moisés
 
-Software Engineering Student, Personal Trainer, Coder, Les Mills Instructor and Tribe Coach, Thinker, Dad.
+Desarrollador full stack en [Black Data](https://blackdata.cl), en Concepción, Chile. Construyo plataformas web, sistemas de gestión y aplicaciones móviles, desde la base de datos hasta la interfaz.
 
-Skills: <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/html-5--v1.png?raw=true' alt='html' height='30'>  <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/css3.png?raw=true' alt='css' height='30'>  <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/javascript--v1.png?raw=true' alt='javascript' height='30'> <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/python--v1.png?raw=true' alt='python' height='30'>  <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/adobe-photoshop--v1.png?raw=true' alt='photoshop' height='30'>
+## Proyecto destacado
 
-- 🔭 I’m currently working on www.lesmills.cl 
-- 🌱 I’m currently learning Mongo <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/mongodb.png?raw=true' alt='mongodb' height='20'>, Node <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/nodejs.png?raw=true' alt='node' height='20'>, React <img src='https://github.com/Frankmoises7/Frankmoises7/blob/master/logos/react-native.png?raw=true' alt='react' height='20'>
-- 📫 How to reach me: frank.moises.dev@gmail.com 
-- ⚡ Fun fact: I really love pasta 🍝 
+**[MiTribu](https://www.mitribu.cl)** es una app para instructores de fitness grupal y sus alumnos. Reúne el registro de asistencia, las rachas, los trofeos y las estadísticas de retención. Está en producción, en la [web](https://app.mitribu.cl) y en [Google Play](https://play.google.com/store/apps/details?id=cl.mitribu.app).
 
+## Tecnologías
 
-[<img src='https://github.com/Frankmoises7/FrankMoises/blob/master/logos/facebook.png?raw=true' alt='facebook' height='40'>](https://www.facebook.com/Fraaaaaaaaank.xd/)  [<img src='https://github.com/Frankmoises7/FrankMoises/blob/master/logos/instagram-new.png?raw=true' alt='instagram' height='40'>](https://www.instagram.com/frankmoises.cl)  
+| Área | Herramientas |
+| --- | --- |
+| Backend | PHP, Laravel, Livewire, Node.js |
+| Frontend | TypeScript, Angular, React, Next.js, Astro, Tailwind CSS |
+| Móvil | Ionic, Capacitor |
+| Datos | PostgreSQL, Supabase, MySQL |
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=frankmoises7)](https://github.com/anuraghazra/github-readme-stats)
+La mayor parte de mi trabajo está en repositorios privados de empresas y clientes.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=frankmoises7&show_icons=true)  
+## Fuera del código
 
+Soy instructor de fitness grupal y Tribe Coach de Les Mills.
+## Contacto
+
+[frank.moises.dev@gmail.com](mailto:frank.moises.dev@gmail.com)
