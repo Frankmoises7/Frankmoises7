@@ -10,13 +10,13 @@
 
 ## 🎮 Mis controles
 
-<img src="assets/tri.svg" alt="Triángulo" width="30"> **Backend**: PHP, Laravel, Livewire, Node.js
+<img src="assets/tri.svg" alt="Triángulo" width="30" align="middle"> **Backend**: PHP, Laravel, Livewire, Node.js
 
-<img src="assets/cir.svg" alt="Círculo" width="30"> **Frontend**: TypeScript, Angular, React, Next.js, Astro, Tailwind CSS
+<img src="assets/cir.svg" alt="Círculo" width="30" align="middle"> **Frontend**: TypeScript, Angular, React, Next.js, Astro, Tailwind CSS
 
-<img src="assets/equis.svg" alt="Equis" width="30"> **Móvil**: Ionic, Capacitor
+<img src="assets/equis.svg" alt="Equis" width="30" align="middle"> **Móvil**: Ionic, Capacitor
 
-<img src="assets/cua.svg" alt="Cuadrado" width="30"> **Datos**: PostgreSQL, Supabase, MySQL
+<img src="assets/cua.svg" alt="Cuadrado" width="30" align="middle"> **Datos**: PostgreSQL, Supabase, MySQL
 
 ## 👾 Ficha del jugador
 
