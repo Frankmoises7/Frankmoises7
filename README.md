@@ -1,25 +1,34 @@
-# Frank Moisés
+<img src="assets/banner.svg" alt="Hola mundo, soy Frank Moisés" width="100%">
 
-Desarrollador full stack en [Black Data](https://blackdata.cl), en Concepción, Chile. Construyo plataformas web, sistemas de gestión y aplicaciones móviles, desde la base de datos hasta la interfaz.
+**Desarrollador full stack en [Black Data](https://blackdata.cl), instructor de fitness grupal y papá.** El orden cambia según la hora del día.
 
-## Proyecto destacado
+## 🕹️ Partida en curso
 
-**[MiTribu](https://www.mitribu.cl)** es una app para instructores de fitness grupal y sus alumnos. Reúne el registro de asistencia, las rachas, los trofeos y las estadísticas de retención. Está en producción, en la [web](https://app.mitribu.cl) y en [Google Play](https://play.google.com/store/apps/details?id=cl.mitribu.app).
+**[MiTribu](https://www.mitribu.cl)** es la app donde se juntan mis dos mundos: el código y el fitness grupal. Tiene rachas, rankings y más de 200 logros, porque ir a entrenar también puede sentirse como un videojuego.
 
-## Tecnologías
+[Abrir la app](https://app.mitribu.cl) · [Descargarla en Google Play](https://play.google.com/store/apps/details?id=cl.mitribu.app)
 
-| Área | Herramientas |
-| --- | --- |
-| Backend | PHP, Laravel, Livewire, Node.js |
-| Frontend | TypeScript, Angular, React, Next.js, Astro, Tailwind CSS |
-| Móvil | Ionic, Capacitor |
-| Datos | PostgreSQL, Supabase, MySQL |
+## 🎮 Mis controles
 
-La mayor parte de mi trabajo está en repositorios privados de empresas y clientes.
+<img src="assets/tri.svg" alt="Triángulo" width="30"> **Backend**: PHP, Laravel, Livewire, Node.js
 
-## Fuera del código
+<img src="assets/cir.svg" alt="Círculo" width="30"> **Frontend**: TypeScript, Angular, React, Next.js, Astro, Tailwind CSS
 
-Soy instructor de fitness grupal y Tribe Coach de Les Mills.
-## Contacto
+<img src="assets/equis.svg" alt="Equis" width="30"> **Móvil**: Ionic, Capacitor
 
-[frank.moises.dev@gmail.com](mailto:frank.moises.dev@gmail.com)
+<img src="assets/cua.svg" alt="Cuadrado" width="30"> **Datos**: PostgreSQL, Supabase, MySQL
+
+## 👾 Ficha del jugador
+
+- **Clase principal:** desarrollador full stack
+- **Clase secundaria:** instructor de fitness grupal
+- **Modo difícil:** papá
+- **Habilidad pasiva:** pensarlo todo dos veces
+- **Recarga de vida:** pasta 🍝
+- **Punto de guardado:** Concepción, Chile
+
+Casi todo mi código vive en repos privados, así que aquí verás pocos niveles desbloqueados.
+
+## 🤝 Modo cooperativo
+
+¿Tienes una idea y te falta un segundo jugador? Escríbeme a [frank.moises.dev@gmail.com](mailto:frank.moises.dev@gmail.com) o búscame en [Instagram](https://www.instagram.com/frankmoises.cl).
